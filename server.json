@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.pixelixe/pixelixe-mcp",
+  "title": "Pixelixe",
+  "description": "Brand-safe MCP for AI agents to create editable, on-brand graphics and automate variants.",
+  "version": "1.0.1",
+  "websiteUrl": "https://pixelixe.com/mcp-server/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://studio.pixelixe.com/api/mcp/v1"
+    }
+  ]
+}
